@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tarot Card Meanings Guide | Complete 78 Card Reference</title>
+<meta name="description" content="Complete tarot card meanings guide for all 78 cards. Explore Major Arcana, Cups, Wands, Swords and Pentacles — upright and reversed keywords with full interpretations.">
+<meta name="keywords" content="tarot card meanings, tarot guide, major arcana, minor arcana meanings, tarot cards upright reversed">
+<link rel="canonical" href="https://lidfetro.github.io/tarot-guide/">
+<meta property="og:title" content="Tarot Card Meanings Guide | Complete 78 Card Reference">
+<meta property="og:description" content="Complete tarot card meanings guide for all 78 cards — upright and reversed keywords with full interpretations.">
+<meta property="og:url" content="https://lidfetro.github.io/tarot-guide/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://stellyra.com/og-tarot-guide.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tarot Card Meanings Guide | Complete 78 Card Reference">
+<meta name="twitter:description" content="Complete tarot card meanings for all 78 cards — Major and Minor Arcana.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Tarot Card Meanings Guide",
+  "url": "https://lidfetro.github.io/tarot-guide/",
+  "description": "Interactive reference guide for all 78 tarot cards with upright and reversed meanings.",
+  "applicationCategory": "ReferenceApplication",
+  "author": {
+    "@type": "Organization",
+    "name": "Stellyra",
+    "url": "https://stellyra.com"
+  },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What do tarot cards mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each tarot card carries symbolic meanings shaped by numerology, astrology, and Kabbalah. Upright cards represent the card's core energy; reversed cards show blockages or internal manifestation of that energy. Explore all 78 card meanings at <a href='https://stellyra.com/en/tarot/cards'>stellyra.com/en/tarot/cards</a>."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many cards are in a tarot deck?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A standard tarot deck contains 78 cards: 22 Major Arcana (The Fool through The World) and 56 Minor Arcana divided into four suits — Cups, Wands, Swords, and Pentacles — each running Ace through King."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the most powerful tarot card?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many readers consider The World (XXI) the most powerful Major Arcana card, representing completion, integration, and wholeness. The Wheel of Fortune and The Sun are also considered highly significant. Strength lies in how every card interacts with its surrounding cards in a spread."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I read tarot for myself?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — self-reading is common and valuable for reflection and guidance. Many readers prefer single-card pulls or three-card spreads for clarity. For a personalised AI-assisted tarot reading, visit <a href='https://stellyra.com/en/tarot'>stellyra.com/en/tarot</a>."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between Major and Minor Arcana?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The 22 Major Arcana cards represent major life themes, karmic lessons, and archetypal forces (e.g. The Tower, The Lovers). The 56 Minor Arcana cards reflect everyday events and situations across four suits: Cups (emotions), Wands (passion/will), Swords (thought/conflict), and Pentacles (material world)."
+      }
+    }
+  ]
+}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0a0a1a;
+  --bg2:#0f0f24;
+  --bg3:#14142e;
+  --accent:#7c3aed;
+  --accent2:#9d5ff5;
+  --gold:#c8a96e;
+  --gold2:#e0c48a;
+  --text:#e8e8f0;
+  --text-muted:#8888aa;
+  --border:#2a2a4a;
+  --card-bg:#12122a;
+  --radius:10px;
+}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Segoe UI',system-ui,sans-serif;
+  font-size:15px;
+  line-height:1.6;
+  min-height:100vh;
+  overflow-x:hidden;
+}
+
+/* Stars */
+body::before{
+  content:'';
+  position:fixed;
+  inset:0;
+  background-image:
+    radial-gradient(1px 1px at 10% 15%, rgba(200,169,110,.7) 0%, transparent 100%),
+    radial-gradient(1px 1px at 25% 40%, rgba(255,255,255,.5) 0%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 40% 10%, rgba(255,255,255,.4) 0%, transparent 100%),
+    radial-gradient(1px 1px at 55% 65%, rgba(200,169,110,.5) 0%, transparent 100%),
+    radial-gradient(1px 1px at 70% 30%, rgba(255,255,255,.6) 0%, transparent 100%),
+    radial-gradient(1px 1px at 80% 80%, rgba(255,255,255,.3) 0%, transparent 100%),
+    radial-gradient(1px 1px at 90% 50%, rgba(200,169,110,.4) 0%, transparent 100%),
+    radial-gradient(1px 1px at 15% 75%, rgba(255,255,255,.5) 0%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 60% 50%, rgba(255,255,255,.3) 0%, transparent 100%),
+    radial-gradient(1px 1px at 35% 85%, rgba(200,169,110,.6) 0%, transparent 100%),
+    radial-gradient(1px 1px at 5% 55%, rgba(255,255,255,.4) 0%, transparent 100%),
+    radial-gradient(1px 1px at 48% 28%, rgba(255,255,255,.5) 0%, transparent 100%),
+    radial-gradient(1px 1px at 75% 12%, rgba(200,169,110,.5) 0%, transparent 100%),
+    radial-gradient(1px 1px at 92% 90%, rgba(255,255,255,.4) 0%, transparent 100%),
+    radial-gradient(1px 1px at 3% 95%, rgba(255,255,255,.3) 0%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 85% 45%, rgba(200,169,110,.4) 0%, transparent 100%),
+    radial-gradient(1px 1px at 20% 20%, rgba(255,255,255,.6) 0%, transparent 100%),
+    radial-gradient(1px 1px at 65% 90%, rgba(255,255,255,.3) 0%, transparent 100%),
+    radial-gradient(1px 1px at 50% 5%, rgba(200,169,110,.7) 0%, transparent 100%),
+    radial-gradient(1px 1px at 30% 60%, rgba(255,255,255,.4) 0%, transparent 100%);
+  pointer-events:none;
+  z-index:0;
+}
+
+/* Layout */
+.container{max-width:1100px;margin:0 auto;padding:0 16px;position:relative;z-index:1}
+
+/* Header */
+header{
+  text-align:center;
+  padding:56px 16px 40px;
+  background:linear-gradient(180deg, rgba(124,58,237,.15) 0%, transparent 100%);
+  position:relative;
+  z-index:1;
+}
+header::after{
+  content:'';
+  display:block;
+  width:200px;height:1px;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent);
+  margin:24px auto 0;
+}
+.site-label{
+  font-size:11px;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--gold);
+  margin-bottom:14px;
+}
+h1{
+  font-size:clamp(1.8rem,5vw,3rem);
+  font-weight:700;
+  background:linear-gradient(135deg,var(--text) 0%,var(--gold) 100%);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  background-clip:text;
+  line-height:1.2;
+  margin-bottom:14px;
+}
+.subtitle{
+  color:var(--text-muted);
+  font-size:.95rem;
+  max-width:560px;
+  margin:0 auto;
+}
+
+/* Controls */
+.controls{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  align-items:center;
+  margin:32px 0 20px;
+}
+.search-wrap{position:relative;flex:1;min-width:200px}
+.search-wrap svg{
+  position:absolute;left:12px;top:50%;transform:translateY(-50%);
+  width:16px;height:16px;fill:none;stroke:var(--text-muted);stroke-width:2;
+  pointer-events:none;
+}
+#search{
+  width:100%;
+  background:var(--card-bg);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  color:var(--text);
+  padding:10px 12px 10px 38px;
+  font-size:.9rem;
+  outline:none;
+  transition:border-color .2s;
+}
+#search:focus{border-color:var(--accent)}
+#search::placeholder{color:var(--text-muted)}
+
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tab{
+  padding:8px 14px;
+  border:1px solid var(--border);
+  border-radius:30px;
+  background:transparent;
+  color:var(--text-muted);
+  cursor:pointer;
+  font-size:.82rem;
+  font-weight:500;
+  transition:all .2s;
+  white-space:nowrap;
+}
+.tab:hover{border-color:var(--accent);color:var(--text)}
+.tab.active{
+  background:var(--accent);
+  border-color:var(--accent);
+  color:#fff;
+}
+
+/* Stats */
+.stats{color:var(--text-muted);font-size:.82rem;margin-bottom:16px}
+.stats span{color:var(--gold)}
+
+/* Grid */
+#grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+  gap:12px;
+  margin-bottom:48px;
+}
+
+/* Card */
+.card{
+  background:var(--card-bg);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  overflow:hidden;
+  transition:border-color .2s, transform .2s;
+  cursor:pointer;
+}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card.expanded{border-color:var(--gold)}
+
+.card-head{
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  padding:14px 14px 10px;
+}
+.card-num{
+  min-width:32px;height:32px;
+  border-radius:6px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:.7rem;font-weight:700;
+  flex-shrink:0;margin-top:1px;
+}
+.major .card-num{background:rgba(124,58,237,.25);color:var(--accent2)}
+.cups .card-num{background:rgba(56,120,237,.2);color:#6aabff}
+.wands .card-num{background:rgba(237,120,56,.2);color:#ffaa6a}
+.swords .card-num{background:rgba(200,80,80,.2);color:#ff8a8a}
+.pentacles .card-num{background:rgba(56,180,100,.2);color:#6ae0a0}
+
+.card-title{
+  flex:1;
+}
+.card-name{
+  font-size:.92rem;
+  font-weight:600;
+  color:var(--text);
+  line-height:1.3;
+}
+.card-suit{
+  font-size:.72rem;
+  color:var(--text-muted);
+  margin-top:2px;
+  text-transform:uppercase;
+  letter-spacing:.08em;
+}
+
+.card-keywords{padding:0 14px 12px}
+.kw-row{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:5px}
+.kw-label{
+  font-size:.65rem;
+  text-transform:uppercase;
+  letter-spacing:.1em;
+  color:var(--text-muted);
+  padding-top:2px;
+  flex-shrink:0;
+}
+.kw-tags{display:flex;flex-wrap:wrap;gap:4px}
+.tag{
+  font-size:.7rem;
+  padding:2px 7px;
+  border-radius:20px;
+  border:1px solid;
+}
+.up-tag{border-color:rgba(200,169,110,.35);color:var(--gold);background:rgba(200,169,110,.07)}
+.rv-tag{border-color:rgba(136,136,170,.3);color:var(--text-muted);background:rgba(136,136,170,.06)}
+
+.card-expand{
+  padding:0 14px 14px;
+  font-size:.82rem;
+  color:var(--text-muted);
+  line-height:1.6;
+  display:none;
+  border-top:1px solid var(--border);
+  margin-top:4px;
+  padding-top:12px;
+}
+.card.expanded .card-expand{display:block}
+.expand-arrow{
+  font-size:.7rem;
+  color:var(--text-muted);
+  padding:0 14px 8px;
+  display:flex;
+  align-items:center;
+  gap:4px;
+  transition:color .2s;
+}
+.card:hover .expand-arrow,.card.expanded .expand-arrow{color:var(--gold)}
+.expand-arrow::before{content:'▼';font-size:.6rem;transition:transform .2s}
+.card.expanded .expand-arrow::before{transform:rotate(180deg)}
+
+/* No results */
+#no-results{
+  text-align:center;
+  padding:60px 20px;
+  color:var(--text-muted);
+  display:none;
+  grid-column:1/-1;
+}
+#no-results.show{display:block}
+
+/* CTA */
+.cta-section{
+  text-align:center;
+  background:linear-gradient(135deg,rgba(124,58,237,.12) 0%,rgba(200,169,110,.08) 100%);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:48px 24px;
+  margin-bottom:48px;
+  position:relative;
+  overflow:hidden;
+}
+.cta-section::before{
+  content:'';
+  position:absolute;
+  top:-80px;left:50%;transform:translateX(-50%);
+  width:400px;height:200px;
+  background:radial-gradient(ellipse,rgba(124,58,237,.2) 0%,transparent 70%);
+  pointer-events:none;
+}
+.cta-section h2{
+  font-size:clamp(1.3rem,3vw,1.8rem);
+  font-weight:700;
+  color:var(--gold);
+  margin-bottom:10px;
+}
+.cta-section p{
+  color:var(--text-muted);
+  max-width:480px;
+  margin:0 auto 28px;
+  font-size:.9rem;
+}
+.cta-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn-primary{
+  display:inline-block;
+  padding:13px 28px;
+  background:linear-gradient(135deg,var(--accent),var(--accent2));
+  color:#fff;
+  text-decoration:none;
+  border-radius:30px;
+  font-weight:600;
+  font-size:.9rem;
+  transition:opacity .2s, transform .2s;
+  box-shadow:0 4px 20px rgba(124,58,237,.35);
+}
+.btn-primary:hover{opacity:.9;transform:translateY(-1px)}
+.btn-secondary{
+  display:inline-block;
+  padding:13px 28px;
+  border:1px solid var(--gold);
+  color:var(--gold);
+  text-decoration:none;
+  border-radius:30px;
+  font-weight:600;
+  font-size:.9rem;
+  transition:background .2s, transform .2s;
+}
+.btn-secondary:hover{background:rgba(200,169,110,.1);transform:translateY(-1px)}
+
+/* FAQ */
+.faq-section{margin-bottom:48px}
+.faq-section h2{
+  font-size:1.3rem;
+  font-weight:700;
+  color:var(--gold);
+  margin-bottom:20px;
+  padding-bottom:10px;
+  border-bottom:1px solid var(--border);
+}
+.faq-item{
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  margin-bottom:10px;
+  overflow:hidden;
+  background:var(--card-bg);
+}
+.faq-q{
+  width:100%;
+  text-align:left;
+  padding:14px 16px;
+  background:none;
+  border:none;
+  color:var(--text);
+  font-size:.88rem;
+  font-weight:600;
+  cursor:pointer;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  transition:color .2s;
+}
+.faq-q:hover{color:var(--gold)}
+.faq-q::after{content:'+';font-size:1.1rem;color:var(--text-muted);flex-shrink:0;transition:transform .2s}
+.faq-item.open .faq-q::after{transform:rotate(45deg);color:var(--gold)}
+.faq-a{
+  padding:0 16px;
+  max-height:0;
+  overflow:hidden;
+  transition:max-height .3s ease, padding .3s ease;
+  font-size:.85rem;
+  color:var(--text-muted);
+  line-height:1.7;
+}
+.faq-item.open .faq-a{max-height:200px;padding:0 16px 14px}
+.faq-a a{color:var(--accent2);text-decoration:none}
+.faq-a a:hover{text-decoration:underline}
+
+/* Footer */
+footer{
+  border-top:1px solid var(--border);
+  padding:32px 0 24px;
+  text-align:center;
+  color:var(--text-muted);
+  font-size:.8rem;
+}
+.footer-brands{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:6px 16px;
+  margin-bottom:14px;
+}
+.footer-brands a{
+  color:var(--text-muted);
+  text-decoration:none;
+  transition:color .2s;
+}
+.footer-brands a:hover{color:var(--gold)}
+.footer-brands a.main{color:var(--gold);font-weight:600}
+.footer-copy{color:var(--text-muted);opacity:.6}
+
+@media(max-width:600px){
+  #grid{grid-template-columns:1fr 1fr}
+  .controls{flex-direction:column;align-items:stretch}
+  .search-wrap{min-width:unset}
+}
+@media(max-width:380px){
+  #grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <p class="site-label">Complete Reference</p>
+    <h1>Tarot Card Meanings Guide</h1>
+    <p class="subtitle">All 78 cards — Major Arcana &amp; Minor Arcana — with upright &amp; reversed keywords and full interpretations.</p>
+  </div>
+</header>
+
+<main class="container">
+  <div class="controls">
+    <div class="search-wrap">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" id="search" placeholder="Search cards by name or keyword…" autocomplete="off">
+    </div>
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-filter="all">All <span id="cnt-all"></span></button>
+      <button class="tab" data-filter="major">Major Arcana</button>
+      <button class="tab" data-filter="cups">Cups</button>
+      <button class="tab" data-filter="wands">Wands</button>
+      <button class="tab" data-filter="swords">Swords</button>
+      <button class="tab" data-filter="pentacles">Pentacles</button>
+    </div>
+  </div>
+  <div class="stats">Showing <span id="cnt-showing">78</span> of <span id="cnt-total">78</span> cards</div>
+
+  <div id="grid">
+    <div id="no-results">No cards match your search.</div>
+  </div>
+
+  <div class="cta-section">
+    <h2>Want a Personalised Tarot Reading?</h2>
+    <p>Discover what the cards reveal for your unique path. Get a free AI-powered tarot reading — no signup needed.</p>
+    <div class="cta-btns">
+      <a href="https://stellyra.com/en/tarot" class="btn-primary" rel="noopener">Get a Free Tarot Reading</a>
+      <a href="https://stellyra.com/en/tarot/cards" class="btn-secondary" rel="noopener">Explore Interactive Cards</a>
+    </div>
+  </div>
+
+  <section class="faq-section">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <button class="faq-q">What do tarot cards mean?</button>
+      <div class="faq-a">Each tarot card carries layered symbolic meanings drawn from numerology, astrology, and Kabbalah. Upright cards express their core energy; reversed cards suggest a block, internalisation, or the shadow side of that energy. You can explore all card meanings interactively at <a href="https://stellyra.com/en/tarot/cards" rel="noopener">stellyra.com/en/tarot/cards</a>.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">How many cards are in a tarot deck?</button>
+      <div class="faq-a">A complete tarot deck contains 78 cards: 22 Major Arcana (numbered 0–XXI) and 56 Minor Arcana split across four suits — Cups, Wands, Swords, and Pentacles. Each suit runs from Ace through 10, plus Page, Knight, Queen, and King.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">What is the most powerful tarot card?</button>
+      <div class="faq-a">Many readers consider The World (XXI) the most auspicious card — it represents completion, wholeness, and mastery. The Wheel of Fortune signals major turning points, while The Sun radiates joy and success. In practice, no single card is universally "most powerful"; meaning always depends on context and surrounding cards.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">Can I read tarot for myself?</button>
+      <div class="faq-a">Absolutely. Self-reading is a powerful tool for reflection and guidance. Daily single-card pulls or three-card past/present/future spreads are ideal starting points. For a personalised AI-assisted reading, visit <a href="https://stellyra.com/en/tarot" rel="noopener">stellyra.com/en/tarot</a> — it's completely free.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">What is the difference between Major and Minor Arcana?</button>
+      <div class="faq-a">The 22 Major Arcana depict archetypal forces and major life themes — karmic events, spiritual lessons, and universal energies (e.g. The Tower, The Lovers, The Moon). The 56 Minor Arcana address everyday situations: Cups govern emotions and relationships, Wands cover passion and will, Swords deal with thought and conflict, and Pentacles represent the material world and body.</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-brands">
+      <a href="https://stellyra.com" class="main" rel="noopener">Built by Stellyra</a>
+      <span>·</span>
+      <a href="https://stellyra.com/br" rel="noopener">LunaOra BR</a>
+      <a href="https://stellyra.com/tr" rel="noopener">Falcim TR</a>
+      <a href="https://stellyra.com/es" rel="noopener">AstroAlma ES</a>
+      <a href="https://stellyra.com/de" rel="noopener">MondSeele DE</a>
+      <a href="https://stellyra.com/en" rel="noopener">CosmicSelf EN</a>
+    </div>
+    <p class="footer-copy">&copy; 2025 Stellyra. For entertainment and reflective purposes.</p>
+  </div>
+</footer>
+
+<script>
+// Card data: [name, number_label, suit, upright_keywords[], reversed_keywords[], meaning]
+// suit: "major" | "cups" | "wands" | "swords" | "pentacles"
+const CARDS = [
+// ── MAJOR ARCANA ──────────────────────────────────────────────────────────────
+["The Fool","0","major",
+  ["new beginnings","spontaneity","innocence","leap of faith"],
+  ["recklessness","naivety","poor judgement","holding back"],
+  "The Fool marks the start of a new journey. Full of optimism and open to experience, he steps forward with fearless trust in the universe. Reversed, this energy can tip into carelessness or an inability to commit."],
+["The Magician","I","major",
+  ["willpower","skill","manifestation","resourcefulness"],
+  ["manipulation","untapped talent","trickery","wasted potential"],
+  "The Magician channels the four elements to turn will into reality. He commands all the tools he needs and acts with focused intent. Reversed, he may use his gifts deceptively or fail to apply them."],
+["The High Priestess","II","major",
+  ["intuition","mystery","inner knowledge","subconscious"],
+  ["hidden agendas","blocked intuition","repressed feelings","secrets"],
+  "The High Priestess guards the threshold between the conscious and unconscious mind. She counsels stillness and inner listening over action. Reversed, important knowledge is being suppressed or ignored."],
+["The Empress","III","major",
+  ["abundance","fertility","nature","nurturing","creativity"],
+  ["dependence","creative block","smothering","neglect"],
+  "The Empress is the archetype of feminine creative power, abundance, and earthly pleasure. She represents growth, beauty, and the nurturing of life. Reversed, her energy may manifest as overprotectiveness or creative stagnation."],
+["The Emperor","IV","major",
+  ["authority","structure","stability","leadership","father figure"],
+  ["domination","rigidity","excessive control","lack of discipline"],
+  "The Emperor represents order, structure, and paternal authority. He provides stability through clear rules and decisive leadership. Reversed, this authority becomes tyrannical, or structure collapses into chaos."],
+["The Hierophant","V","major",
+  ["tradition","conformity","spiritual guidance","education","institutions"],
+  ["rebellion","unorthodoxy","blind dogma","challenging convention"],
+  "The Hierophant is the bridge between heaven and earth, transmitting sacred knowledge through established traditions. He counsels adherence to ritual and community. Reversed, he calls for questioning rigid systems."],
+["The Lovers","VI","major",
+  ["love","union","alignment","choices","relationships"],
+  ["disharmony","imbalance","misalignment","bad choices"],
+  "The Lovers speak of meaningful partnership and the alignment of values. Beyond romance, this card asks you to choose authentically and commit fully. Reversed, it warns of disharmony, indecision, or a misaligned relationship."],
+["The Chariot","VII","major",
+  ["willpower","determination","victory","control","triumph"],
+  ["lack of direction","aggression","defeat","loss of control"],
+  "The Chariot is the card of focused willpower overcoming all obstacles. The querent harnesses opposing forces and drives forward with unwavering intent. Reversed, the drive becomes aggression or direction is lost."],
+["Strength","VIII","major",
+  ["courage","patience","inner strength","compassion","taming passions"],
+  ["self-doubt","weakness","insecurity","raw emotion"],
+  "Strength shows the quiet power of compassion over brute force — taming the lion with a gentle hand. It speaks to emotional courage and persistence. Reversed, inner doubt or fear of one's own power holds the querent back."],
+["The Hermit","IX","major",
+  ["solitude","introspection","guidance","soul-searching","wisdom"],
+  ["isolation","loneliness","withdrawal","lost","stubbornness"],
+  "The Hermit withdraws from the world to seek inner truth, lighting his lantern only for himself and for those ready to follow. Reversed, the withdrawal becomes unhealthy isolation or a refusal to seek guidance."],
+["Wheel of Fortune","X","major",
+  ["luck","fate","turning point","cycles","destiny"],
+  ["bad luck","resistance to change","breaking cycles","no control"],
+  "The Wheel of Fortune marks a pivotal turning point where fate steps in. Cycles turn; what was down rises, what was up descends. Reversed, it may indicate clinging to the past or a run of misfortune."],
+["Justice","XI","major",
+  ["fairness","truth","cause and effect","law","integrity"],
+  ["injustice","unfairness","dishonesty","avoiding accountability"],
+  "Justice weighs all things impartially — actions have consequences, and truth will prevail. It often appears around legal matters or karmic reckonings. Reversed, a situation is being handled unfairly or responsibility is being dodged."],
+["The Hanged Man","XII","major",
+  ["pause","surrender","new perspective","letting go","sacrifice"],
+  ["stalling","resistance","indecision","martyrdom"],
+  "The Hanged Man voluntarily suspends himself to gain a new angle on reality. The pause is purposeful — in surrender comes revelation. Reversed, the waiting becomes stalling, or sacrifice is made bitterly rather than willingly."],
+["Death","XIII","major",
+  ["transformation","endings","change","transition","release"],
+  ["resistance to change","stagnation","holding on","fear of the unknown"],
+  "Death rarely means physical death — it is the great transformer, clearing away what no longer serves so something new can be born. Reversed, this inevitable transformation is being resisted, causing stagnation."],
+["Temperance","XIV","major",
+  ["balance","patience","moderation","purpose","alchemy"],
+  ["imbalance","excess","self-healing","re-alignment needed"],
+  "Temperance blends opposing forces into harmonious flow, guiding with patience and a long-term vision. It counsels moderation and trust in the process. Reversed, life feels out of balance and recalibration is needed."],
+["The Devil","XV","major",
+  ["bondage","materialism","shadow self","addiction","restriction"],
+  ["releasing chains","detachment","breaking free","reclaiming power"],
+  "The Devil shows the querent in voluntary bondage to material pleasures, fear, or destructive patterns — but the chains are loose; freedom is a choice. Reversed, those chains are being recognised and broken."],
+["The Tower","XVI","major",
+  ["sudden change","upheaval","revelation","chaos","awakening"],
+  ["avoiding disaster","delaying collapse","fear of change"],
+  "The Tower is struck by lightning and crumbles — but what it destroys was built on a false foundation. Sudden disruption clears the ground for truth. Reversed, the upheaval is delayed or its impact is softened."],
+["The Star","XVII","major",
+  ["hope","renewal","inspiration","serenity","spirituality"],
+  ["despair","lack of faith","hopelessness","disconnection"],
+  "The Star pours healing waters after the chaos of The Tower — a moment of stillness, hope, and deep spiritual renewal. Reversed, hope is lost or a sense of spiritual disconnection shadows the path."],
+["The Moon","XVIII","major",
+  ["illusion","fear","the unconscious","deception","anxiety"],
+  ["releasing fear","clarity","inner confusion","truth emerging"],
+  "The Moon illuminates hidden fears and illusions, inviting the querent to face the shadow world of the subconscious. Things are not as they appear. Reversed, confusion lifts and truths that were hidden begin to surface."],
+["The Sun","XIX","major",
+  ["joy","success","positivity","vitality","clarity"],
+  ["blocked joy","negativity","pessimism","excessive pride"],
+  "The Sun radiates pure joy, confidence, and success — a child dancing freely in the light. Clarity and vitality abound. Reversed, the light is temporarily obscured; joy may be dimmed by self-doubt or negativity."],
+["Judgement","XX","major",
+  ["reflection","reckoning","awakening","absolution","calling"],
+  ["self-doubt","refusal to change","ignoring the call","self-judgement"],
+  "Judgement sounds the call to rise and be transformed — to shed the past and answer a higher calling with clarity and self-honesty. Reversed, the call is being ignored or harsh self-criticism prevents forward movement."],
+["The World","XXI","major",
+  ["completion","integration","accomplishment","wholeness","travel"],
+  ["incomplete","seeking closure","lack of completion","stagnation"],
+  "The World marks triumphant completion of a great cycle — full integration of all lessons learned and joyful participation in the dance of life. Reversed, the finish line is close but something prevents final closure."],
+
+// ── CUPS ──────────────────────────────────────────────────────────────────────
+["Ace of Cups","Ace","cups",
+  ["new love","emotional beginnings","intuition","creativity","overflow"],
+  ["blocked emotions","emptiness","repressed feelings","closed heart"],
+  "The Ace of Cups offers a new emotional beginning — the purest gift of love, compassion, and intuitive opening. It signals the seeds of a deep connection or creative outpouring. Reversed, emotions are blocked or a heart remains closed."],
+["Two of Cups","2","cups",
+  ["unity","partnership","mutual attraction","connection"],
+  ["imbalance","broken partnership","tension","disconnection"],
+  "The Two of Cups celebrates the meeting of two souls in mutual respect and attraction. It governs the early stages of deep partnership. Reversed, imbalance or tension disrupts the harmony of a relationship."],
+["Three of Cups","3","cups",
+  ["celebration","friendship","community","joy","collaboration"],
+  ["overindulgence","isolation","gossip","cancelled celebration"],
+  "The Three of Cups is pure celebration — friends raising their cups in shared joy and community. Reversed, festivities go too far or social connections are strained by gossip."],
+["Four of Cups","4","cups",
+  ["apathy","contemplation","reevaluation","disconnection","boredom"],
+  ["new awareness","motivation","accepting new opportunities"],
+  "The Four of Cups shows a figure lost in introspection, blind to the cup being offered from the unknown. Meditation has turned to apathy. Reversed, the fog lifts and a new opportunity is finally seen and accepted."],
+["Five of Cups","5","cups",
+  ["loss","grief","disappointment","regret","sorrow"],
+  ["moving on","acceptance","finding hope","forgiveness"],
+  "The Five of Cups focuses on what has been spilled, mourning loss while three cups still stand behind. It is a card of grief and the lessons of sorrow. Reversed, healing begins and the querent turns toward what remains."],
+["Six of Cups","6","cups",
+  ["nostalgia","childhood","innocence","reunion","happy memories"],
+  ["stuck in the past","outgrowing the past","naivety","moving forward"],
+  "The Six of Cups bathes the present in the golden light of fond memories and innocent joy — childhood revisited, old friends, or simple acts of giving. Reversed, nostalgia becomes a trap that prevents present growth."],
+["Seven of Cups","7","cups",
+  ["illusion","wishful thinking","fantasy","choices","imagination"],
+  ["clarity","decisiveness","reality check","making choices"],
+  "The Seven of Cups floats a parade of tempting visions — desires, fears, and fantasies. Not all that glitters is real. Reversed, the mist clears and decisions can be made with clear-eyed realism."],
+["Eight of Cups","8","cups",
+  ["walking away","disappointment","abandonment","seeking deeper meaning"],
+  ["aimlessness","stagnation","fear of moving on","unfinished business"],
+  "The Eight of Cups shows someone turning their back on a seemingly complete emotional situation to seek deeper fulfilment. Leaving is courageous. Reversed, the querent lingers out of fear of the unknown."],
+["Nine of Cups","9","cups",
+  ["contentment","satisfaction","wishes fulfilled","gratitude","pleasure"],
+  ["smugness","dissatisfaction","overindulgence","unfulfilled wishes"],
+  "The Nine of Cups is the wish card — emotional fulfilment, pleasure, and the joy of having what you desire. Reversed, satisfaction proves hollow or wishes are misaligned with deeper values."],
+["Ten of Cups","10","cups",
+  ["harmony","family","divine love","bliss","long-term happiness"],
+  ["broken home","disharmony","misaligned values","fractured family"],
+  "The Ten of Cups represents the ultimate emotional fulfilment — a loving family, a harmonious home, and abiding joy. Reversed, domestic harmony is disrupted or a family unit is fractured."],
+["Page of Cups","Page","cups",
+  ["creative sensitivity","intuitive messages","new feelings","dreamer"],
+  ["immaturity","creative blocks","emotional immaturity","bad news"],
+  "The Page of Cups brings dreamy, intuitive messages — an invitation to embrace imagination and emotional openness. Reversed, emotional immaturity or a tendency to daydream rather than act holds things back."],
+["Knight of Cups","Knight","cups",
+  ["romance","charm","following the heart","idealism","invitation"],
+  ["moodiness","disappointment","unrealistic expectations","being led astray"],
+  "The Knight of Cups rides in with romantic idealism, pursuing his heart's vision with charm and grace. Reversed, he becomes moody or chases illusions that lead nowhere."],
+["Queen of Cups","Queen","cups",
+  ["emotional intelligence","intuition","compassion","nurturing","empathy"],
+  ["insecurity","emotional manipulation","dependency","moodiness"],
+  "The Queen of Cups rules the emotional realm with deep empathy and intuitive wisdom. She listens beyond words. Reversed, her emotional sensitivity curdles into manipulation or she loses herself in others' feelings."],
+["King of Cups","King","cups",
+  ["emotional balance","compassion","diplomacy","wisdom","calm"],
+  ["emotional manipulation","moodiness","volatility","cold heart"],
+  "The King of Cups masters his emotional world — steady, compassionate, and wise in matters of the heart. Reversed, he suppresses feelings or uses emotional intelligence as a tool of manipulation."],
+
+// ── WANDS ─────────────────────────────────────────────────────────────────────
+["Ace of Wands","Ace","wands",
+  ["inspiration","new ideas","creative spark","potential","enthusiasm"],
+  ["delays","creative block","lack of passion","missed opportunities"],
+  "The Ace of Wands is the primal spark of creative fire — a burst of inspiration, passion, and the urge to begin something bold. Reversed, the spark is suppressed by delays or self-doubt."],
+["Two of Wands","2","wands",
+  ["planning","future vision","progress","discovery","boldness"],
+  ["indecision","lack of planning","fear of the unknown","playing it safe"],
+  "The Two of Wands shows a figure gazing at the horizon, globe in hand — the world is his to explore. Plans are forming and a bold venture beckons. Reversed, fear keeps the querent close to the familiar."],
+["Three of Wands","3","wands",
+  ["expansion","foresight","overseas opportunities","momentum","leadership"],
+  ["lack of foresight","obstacles","delays","setbacks abroad"],
+  "The Three of Wands watches ships carry his ambitions outward — expansion, trade, and far horizons. Long-term vision pays off. Reversed, plans are stalled or obstacles block an international or large-scale venture."],
+["Four of Wands","4","wands",
+  ["celebration","homecoming","harmony","community","milestone"],
+  ["breakdown of community","lack of celebration","transition","instability at home"],
+  "The Four of Wands marks a joyful milestone — a completion celebrated with community, a homecoming, or a wedding. Reversed, the celebration is muted or a home environment is unsettled."],
+["Five of Wands","5","wands",
+  ["conflict","competition","disagreement","tension","chaos"],
+  ["avoiding conflict","end of conflict","compromise","inner conflict"],
+  "The Five of Wands shows five figures clashing — competitive tension, scattered energy, and noisy disagreement. Reversed, the conflict ends or the querent avoids necessary confrontation."],
+["Six of Wands","6","wands",
+  ["victory","public recognition","success","pride","progress"],
+  ["egotism","private victory","fall from grace","lack of recognition"],
+  "The Six of Wands rides through the crowd in triumph — hard work earns public acclaim and well-deserved recognition. Reversed, victory arrives without acknowledgement or arrogance undermines success."],
+["Seven of Wands","7","wands",
+  ["perseverance","challenge","courage","competition","standing your ground"],
+  ["giving up","overwhelmed","indecision","backing down"],
+  "The Seven of Wands holds the high ground against multiple challengers — courage and conviction are required to maintain position. Reversed, the pressure becomes overwhelming or the querent abandons a worthy position."],
+["Eight of Wands","8","wands",
+  ["speed","swift action","air travel","momentum","rapid change"],
+  ["delays","frustration","poor timing","slowing down"],
+  "The Eight of Wands shows eight wands in rapid flight — everything is moving fast and communication flows freely. Act now. Reversed, momentum stalls or messages are lost."],
+["Nine of Wands","9","wands",
+  ["resilience","persistence","test of faith","boundaries","last stand"],
+  ["exhaustion","giving up","paranoia","stubbornness"],
+  "The Nine of Wands is battered but still standing — wounded yet resilient, guarding what has been fought for. Reversed, fatigue is genuine and the boundary between persistence and stubbornness blurs."],
+["Ten of Wands","10","wands",
+  ["burden","overwork","responsibility","hard work","completion"],
+  ["unburdening","delegation","release","burning out"],
+  "The Ten of Wands carries a heavy load toward the finish line — the price of ambition is shouldering great responsibility. Reversed, that burden must be shared or set down before it causes collapse."],
+["Page of Wands","Page","wands",
+  ["exploration","enthusiasm","free spirit","discovery","new ideas"],
+  ["immaturity","impulsiveness","lack of direction","scattered energy"],
+  "The Page of Wands brings adventurous, enthusiastic energy — free-spirited curiosity ready to explore new territory. Reversed, impulsiveness scatters energy without productive focus."],
+["Knight of Wands","Knight","wands",
+  ["energy","passion","adventure","impulsiveness","fearless action"],
+  ["recklessness","anger","haste","scattered energy","arrogance"],
+  "The Knight of Wands charges headlong into adventure — bold, passionate, and impossibly energetic. Reversed, reckless haste leads to costly mistakes."],
+["Queen of Wands","Queen","wands",
+  ["confidence","independence","vibrancy","determination","charisma"],
+  ["selfishness","jealousy","demands","bossy","burning out"],
+  "The Queen of Wands commands her domain with fierce confidence and warmth — a natural leader who radiates vitality. Reversed, her fiery nature turns demanding or jealousy undermines her strength."],
+["King of Wands","King","wands",
+  ["natural leader","vision","entrepreneur","honour","inspiration"],
+  ["impulsiveness","tyranny","visions without follow-through","ruthlessness"],
+  "The King of Wands is the visionary entrepreneur — bold, charismatic, and driven to turn inspired ideas into lasting empires. Reversed, his passion becomes impatience or a ruthless disregard for others."],
+
+// ── SWORDS ────────────────────────────────────────────────────────────────────
+["Ace of Swords","Ace","swords",
+  ["breakthrough","clarity","truth","mental force","new idea"],
+  ["confusion","misinformation","chaos","failed communication"],
+  "The Ace of Swords cuts through confusion with the sharpest blade of truth — a breakthrough insight or moment of absolute clarity. Reversed, that same blade causes chaos or communication misfires."],
+["Two of Swords","2","swords",
+  ["indecision","blocked emotions","stalemate","avoidance","impasse"],
+  ["indecision ending","confusion","information overload","truth revealed"],
+  "The Two of Swords sits in uneasy truce — blindfolded, swords crossed, avoiding a decision. Rest in the impasse is temporary. Reversed, the blindfold comes off but the flood of information is hard to process."],
+["Three of Swords","3","swords",
+  ["heartbreak","grief","sorrow","loss","pain"],
+  ["recovery","forgiveness","moving on","releasing pain"],
+  "The Three of Swords is raw heartbreak — three blades pierce the heart and the grief is real. But acknowledged pain is the first step to healing. Reversed, the wound is healing and forgiveness — of self or others — becomes possible."],
+["Four of Swords","4","swords",
+  ["rest","recuperation","contemplation","sanctuary","recovery"],
+  ["restlessness","burnout","forced rest","stagnation"],
+  "The Four of Swords prescribes rest — retreat to a quiet sanctuary to restore mind and body after battle. Reversed, rest is resisted or illness forces the pause that was refused."],
+["Five of Swords","5","swords",
+  ["conflict","defeat","win at all costs","betrayal","hollow victory"],
+  ["reconciliation","making amends","releasing grudges","past conflict"],
+  "The Five of Swords wins the battle but surveys a field of shame — the cost of ruthless victory is too high. Reversed, old wounds can finally be acknowledged and reconciliation sought."],
+["Six of Swords","6","swords",
+  ["transition","moving on","travel","leaving trouble behind","healing"],
+  ["stuck in the past","resisting transition","emotional baggage","upheaval"],
+  "The Six of Swords ferries passengers away from stormy waters toward calmer shores — a necessary transition, still carrying memories but moving forward. Reversed, the move is blocked by clinging to what must be left."],
+["Seven of Swords","7","swords",
+  ["deception","strategy","stealth","trickery","getting away with something"],
+  ["coming clean","confession","returning what was taken","caught"],
+  "The Seven of Swords slips away in the night with stolen swords — strategic cunning, but also deceit and acting alone. Reversed, a deception is uncovered or the querent decides honesty is the better path."],
+["Eight of Swords","8","swords",
+  ["restriction","imprisonment","powerlessness","victimhood","fear"],
+  ["releasing restrictions","finding freedom","seeing clearly","empowerment"],
+  "The Eight of Swords is blindfolded and bound — yet the ropes are loose and the path away is clear. The prison is largely mental. Reversed, the blindfold slips and liberation becomes possible through changed thinking."],
+["Nine of Swords","9","swords",
+  ["anxiety","nightmares","despair","worry","mental anguish"],
+  ["hope","release from worry","seeking help","working through fears"],
+  "The Nine of Swords wakes in the dark at 3 a.m., plagued by dread — a card of anxiety, overthinking, and fears that seem far worse in the mind than in reality. Reversed, help is sought and the cycle of worry begins to break."],
+["Ten of Swords","10","swords",
+  ["endings","loss","defeat","painful conclusion","backstabbing"],
+  ["recovery","regeneration","resistance to inevitable end","rising again"],
+  "The Ten of Swords marks a dramatic, painful conclusion — the worst has happened, but it is definitively over. Dawn is on the horizon. Reversed, a bitter end is resisted or a slow, hard recovery begins."],
+["Page of Swords","Page","swords",
+  ["curiosity","wit","mental agility","new ideas","truth-seeking"],
+  ["all talk no action","hasty decisions","gossip","deception"],
+  "The Page of Swords is quick-minded and hungry for knowledge — a keen observer who speaks truth boldly. Reversed, mental sharpness turns to cutting gossip or big ideas are never acted on."],
+["Knight of Swords","Knight","swords",
+  ["ambition","action","drive","focus","charging ahead"],
+  ["impulsiveness","recklessness","overbearing","blinded by ambition"],
+  "The Knight of Swords charges forward at full gallop — single-minded, sharp, and utterly committed to his mission. Reversed, that drive becomes reckless or tramples over others."],
+["Queen of Swords","Queen","swords",
+  ["clear boundaries","direct communication","independence","sharp mind","truth"],
+  ["coldness","cruelty","bitterness","excessive criticism","isolation"],
+  "The Queen of Swords sees and speaks truth without sentiment — clear, direct, and utterly fair. Reversed, her clarity becomes cold cruelty or bitterness that shuts out warmth."],
+["King of Swords","King","swords",
+  ["intellectual power","authority","truth","ethics","clear thinking"],
+  ["misuse of power","manipulation","coldness","tyranny","abuse of authority"],
+  "The King of Swords commands with intellectual authority and unwavering ethics — the just judge, the wise strategist. Reversed, his power corrupts into manipulation or tyrannical control."],
+
+// ── PENTACLES ─────────────────────────────────────────────────────────────────
+["Ace of Pentacles","Ace","pentacles",
+  ["new financial opportunity","abundance","prosperity","manifestation"],
+  ["lost opportunity","lack of planning","scarcity mindset","missed chance"],
+  "The Ace of Pentacles offers a golden seed — a new financial opportunity, a material gift, or the inception of a prosperous venture. Reversed, the opportunity is squandered or scarcity thinking closes the door."],
+["Two of Pentacles","2","pentacles",
+  ["balance","adaptability","time management","juggling priorities"],
+  ["imbalance","disorganisation","overwhelm","poor financial decisions"],
+  "The Two of Pentacles juggles two coins in a graceful dance — keeping multiple priorities in motion with agility and humour. Reversed, the juggling act collapses under poor planning or too many demands."],
+["Three of Pentacles","3","pentacles",
+  ["teamwork","collaboration","learning","craftsmanship","implementation"],
+  ["misalignment","disorganisation","poor communication","lone wolf"],
+  "The Three of Pentacles shows master craftsman, architect, and cleric collaborating on a great work — skill combined with teamwork creates excellence. Reversed, collaboration breaks down through poor communication."],
+["Four of Pentacles","4","pentacles",
+  ["security","control","savings","conservation","frugality"],
+  ["greed","materialism","possessiveness","financial insecurity","hoarding"],
+  "The Four of Pentacles clings tightly to his coins — financial security and prudent saving, but also possessiveness and fear of loss. Reversed, greed dominates or wealth is spent recklessly out of insecurity."],
+["Five of Pentacles","5","pentacles",
+  ["financial loss","poverty","hardship","insecurity","isolation"],
+  ["recovery","spiritual wealth","improvement","accepting help"],
+  "The Five of Pentacles trudges through the cold, overlooking the warmth of a lit window — material hardship and a feeling of being left out. Reversed, the tide turns and help finally arrives."],
+["Six of Pentacles","6","pentacles",
+  ["generosity","charity","giving and receiving","wealth sharing","balance"],
+  ["debt","selfishness","power imbalance","strings attached","inequality"],
+  "The Six of Pentacles distributes wealth with a scales in hand — fair generosity, balanced giving and receiving. Reversed, charity comes with hidden conditions or a power imbalance corrupts the exchange."],
+["Seven of Pentacles","7","pentacles",
+  ["long-term vision","perseverance","investment","patience","harvest"],
+  ["impatience","lack of reward","poor investment","aimless work"],
+  "The Seven of Pentacles pauses to survey the growing harvest — patience and steady effort are paying off, but the full yield lies ahead. Reversed, effort has not produced results or energy has been misinvested."],
+["Eight of Pentacles","8","pentacles",
+  ["diligence","skill development","craftsmanship","dedication","mastery"],
+  ["perfectionism","lack of ambition","shortcuts","mediocrity"],
+  "The Eight of Pentacles is the committed apprentice — heads-down, honing his craft with focused repetition. Mastery comes through disciplined effort. Reversed, attention to quality slips or skills are developed for the wrong reasons."],
+["Nine of Pentacles","9","pentacles",
+  ["abundance","luxury","self-sufficiency","independence","achievement"],
+  ["overspending","financial dependence","superficiality","hustling without pause"],
+  "The Nine of Pentacles stands in a lush garden she built herself — the reward of self-discipline is graceful, independent abundance. Reversed, financial security is less stable than it appears or the fruits of labour are squandered."],
+["Ten of Pentacles","10","pentacles",
+  ["legacy","family wealth","long-term success","stability","inheritance"],
+  ["financial failure","instability","family conflict","broken legacy"],
+  "The Ten of Pentacles depicts multigenerational wealth and the deep stability of a lineage built well. Reversed, a family's material or emotional foundation cracks under conflict or poor stewardship."],
+["Page of Pentacles","Page","pentacles",
+  ["opportunity","ambition","diligence","new beginnings in career","student"],
+  ["lack of progress","procrastination","learn from failure","missed opportunities"],
+  "The Page of Pentacles gazes with wonder at his coin — a diligent student eager to manifest his ambitions through steady, committed effort. Reversed, he struggles to move from planning to action."],
+["Knight of Pentacles","Knight","pentacles",
+  ["efficiency","hard work","routine","responsibility","thoroughness"],
+  ["laziness","boredom","feeling stuck","obsession with routine"],
+  "The Knight of Pentacles moves slowly and methodically, but nothing slips past him — dependable, thorough, and committed to completing the work. Reversed, his routine becomes a rut and progress stalls."],
+["Queen of Pentacles","Queen","pentacles",
+  ["practicality","nurturing","financial security","resourcefulness","down-to-earth"],
+  ["financial dependence","smothering","self-neglect","unbalanced home life"],
+  "The Queen of Pentacles creates a warm, abundant home through practical wisdom and earthy generosity — equally capable of business and nurture. Reversed, she neglects her own needs or ties her worth to material security."],
+["King of Pentacles","King","pentacles",
+  ["abundance","financial mastery","success","security","discipline"],
+  ["greed","materialism","stubborn","poor financial decisions","corruption"],
+  "The King of Pentacles has turned vision into empire — a steady, masterful steward of wealth who leads by example and rewards loyalty. Reversed, financial power is misused or greed corrupts sound judgement."]
+];
+
+// ── Build DOM ─────────────────────────────────────────────────────────────────
+const grid = document.getElementById('grid');
+const noResults = document.getElementById('no-results');
+const searchInput = document.getElementById('search');
+const tabs = document.querySelectorAll('.tab');
+const cntShowing = document.getElementById('cnt-showing');
+const cntTotal = document.getElementById('cnt-total');
+const cntAll = document.getElementById('cnt-all');
+
+cntAll.textContent = '('+CARDS.length+')';
+cntTotal.textContent = CARDS.length;
+
+function suitLabel(s){
+  return {major:'Major Arcana',cups:'Cups',wands:'Wands',swords:'Swords',pentacles:'Pentacles'}[s]||s;
+}
+
+function buildCard(data){
+  const [name,num,suit,up,rv,meaning] = data;
+  const el = document.createElement('div');
+  el.className = 'card '+suit;
+  el.dataset.suit = suit;
+  el.dataset.name = name.toLowerCase();
+  el.dataset.keywords = [...up,...rv].join(' ').toLowerCase();
+
+  const upTags = up.map(k=>`<span class="tag up-tag">${k}</span>`).join('');
+  const rvTags = rv.map(k=>`<span class="tag rv-tag">${k}</span>`).join('');
+
+  el.innerHTML = `
+    <div class="card-head">
+      <div class="card-num">${num}</div>
+      <div class="card-title">
+        <div class="card-name">${name}</div>
+        <div class="card-suit">${suitLabel(suit)}</div>
+      </div>
+    </div>
+    <div class="card-keywords">
+      <div class="kw-row"><span class="kw-label">Up</span><div class="kw-tags">${upTags}</div></div>
+      <div class="kw-row"><span class="kw-label">Rev</span><div class="kw-tags">${rvTags}</div></div>
+    </div>
+    <div class="expand-arrow">Click to read full meaning</div>
+    <div class="card-expand">${meaning}</div>`;
+
+  el.addEventListener('click',()=>el.classList.toggle('expanded'));
+  return el;
+}
+
+const cardEls = CARDS.map(buildCard);
+cardEls.forEach(el=>grid.appendChild(el));
+grid.appendChild(noResults);
+
+// ── Filter logic ──────────────────────────────────────────────────────────────
+let activeFilter = 'all';
+let searchTerm = '';
+
+function applyFilters(){
+  let count = 0;
+  cardEls.forEach(el=>{
+    const suitMatch = activeFilter==='all' || el.dataset.suit===activeFilter;
+    const q = searchTerm.toLowerCase().trim();
+    const textMatch = !q ||
+      el.dataset.name.includes(q) ||
+      el.dataset.keywords.includes(q);
+    const show = suitMatch && textMatch;
+    el.style.display = show?'':'none';
+    if(show) count++;
+  });
+  cntShowing.textContent = count;
+  noResults.classList.toggle('show', count===0);
+}
+
+tabs.forEach(tab=>{
+  tab.addEventListener('click',()=>{
+    tabs.forEach(t=>t.classList.remove('active'));
+    tab.classList.add('active');
+    activeFilter = tab.dataset.filter;
+    applyFilters();
+  });
+});
+
+searchInput.addEventListener('input',e=>{
+  searchTerm = e.target.value;
+  applyFilters();
+});
+
+// ── FAQ accordion ─────────────────────────────────────────────────────────────
+document.querySelectorAll('.faq-q').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const item = btn.closest('.faq-item');
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+    if(!wasOpen) item.classList.add('open');
+  });
+});
+</script>
+</body>
+</html>
